@@ -1,0 +1,478 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La historia de Internet</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #2c2118;
+    color: #39291c;
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.9;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: #392719;
+    color: #ead7b5;
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 5px double #b18a51;
+}
+
+header h2 {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #c5a77e;
+    font-style: italic;
+}
+
+/* MENU */
+
+nav {
+    background: #59412d;
+    text-align: center;
+    padding: 14px;
+    border-bottom: 2px solid #b18a51;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #f0dfbd;
+    text-decoration: none;
+    margin: 0 13px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e3b968;
+    text-decoration: underline;
+}
+
+/* PORTADA */
+
+.portada {
+    text-align: center;
+    padding: 95px 20px;
+    background: linear-gradient(135deg, #b18a58, #e1c69b, #a57a49);
+    border-bottom: 8px double #6c4b2c;
+}
+
+.portada h1 {
+    font-size: 48px;
+    color: #49311c;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 3px #ffffff70;
+}
+
+.portada p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 19px;
+    color: #49311c;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 30px;
+    background: #59412d;
+    color: #f5e6c9;
+    padding: 12px 30px;
+    text-decoration: none;
+    border: 2px solid #d2ad73;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #80603c;
+    transform: scale(1.05);
+}
+
+/* CONTENIDO */
+
+.contenedor {
+    max-width: 950px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.capitulo {
+    background: #e9d8b8;
+    padding: 35px;
+    margin: 35px 0;
+    border: 3px double #947047;
+    box-shadow: 5px 7px 15px #0006;
+    transition: 0.3s;
+}
+
+.capitulo:hover {
+    transform: translateY(-4px);
+    box-shadow: 7px 10px 20px #0008;
+}
+
+.numero {
+    color: #99703f;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #684525;
+    font-size: 27px;
+    margin: 12px 0 22px;
+    border-bottom: 2px solid #b18a58;
+    padding-bottom: 10px;
+}
+
+.capitulo p {
+    font-size: 17px;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+.fecha {
+    color: #875326;
+    font-weight: bold;
+}
+
+.redes {
+    background: #d5bd96;
+    padding: 20px;
+    border-left: 5px solid #88633a;
+    margin: 20px 0;
+}
+
+.redes p {
+    margin-bottom: 10px;
+}
+
+/* FINAL */
+
+.final {
+    text-align: center;
+    background: #d9c19a;
+}
+
+.final h2 {
+    border: none;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #392719;
+    color: #e6d3b1;
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 5px double #b18a51;
+}
+
+footer p {
+    color: #c5a77e;
+    font-style: italic;
+}
+
+/* MOVILES */
+
+@media(max-width: 650px) {
+
+    header h2 {
+        font-size: 21px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .portada h1 {
+        font-size: 34px;
+    }
+
+    .portada {
+        padding: 65px 20px;
+    }
+
+    .capitulo {
+        padding: 22px;
+    }
+
+    .capitulo p {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>✦ ARCHIVO HISTÓRICO ✦</h2>
+    <p>Un viaje por la evolución de la tecnología</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#antes">El comienzo</a>
+    <a href="#arpanet">ARPANET</a>
+    <a href="#internet">Internet</a>
+    <a href="#www">WWW</a>
+</nav>
+
+<section class="portada" id="inicio">
+
+    <h1>La historia de Internet</h1>
+
+    <p>
+    Hace muchos años, cuando las computadoras apenas comenzaban
+    a desarrollarse, un grupo de científicos tuvo una idea
+    que cambiaría el mundo: conectar computadoras para poder
+    compartir información a grandes distancias.
+    Esta es la historia de cómo nació Internet.
+    </p>
+
+    <a href="#antes" class="boton">
+        Comenzar el viaje →
+    </a>
+
+</section>
+
+<main class="contenedor">
+
+    <section class="capitulo" id="antes">
+
+        <span class="numero">CAPÍTULO I</span>
+
+        <h2>Antes de Internet: Los primeros mensajes</h2>
+
+        <p>
+        Érase una vez un mundo en el que las personas no podían
+        enviar mensajes instantáneos por computadoras.
+        Para comunicarse a grandes distancias utilizaban
+        diferentes medios, entre ellos el telégrafo.
+        </p>
+
+        <p>
+        En 1840 se desarrolló el telégrafo eléctrico, un invento
+        que permitía enviar señales eléctricas mediante cables
+        conectados entre un origen y un destino.
+        </p>
+
+        <p>
+        Para transmitir mensajes utilizaba el código Morse,
+        formado por puntos y rayas que representaban letras
+        y números.
+        Aunque fue un gran avance, los científicos soñaban
+        con una nueva forma de comunicación.
+        </p>
+
+    </section>
+
+    <section class="capitulo" id="arpanet">
+
+        <span class="numero">CAPÍTULO II</span>
+
+        <h2>El nacimiento de ARPANET</h2>
+
+        <p>
+        Nuestra historia continúa en 1958, cuando Estados
+        Unidos fundó ARPA, una agencia dedicada a desarrollar
+        nuevas tecnologías e investigaciones.
+        </p>
+
+        <p>
+        En 1962, el científico John Licklider dirigió un
+        programa de investigación relacionado con las
+        computadoras. Su idea era lograr que diferentes
+        equipos pudieran comunicarse entre sí.
+        </p>
+
+        <p>
+        Después de varios años de trabajo, en 1967 se presentó
+        un plan para crear una red de computadoras llamada
+        ARPANET.
+        </p>
+
+        <p>
+        Finalmente, en 1971, ARPANET ya contaba con 23 puntos
+        conectados. ¡La comunicación entre computadoras
+        comenzaba a convertirse en realidad!
+        </p>
+
+    </section>
+
+    <section class="capitulo" id="internet">
+
+        <span class="numero">CAPÍTULO III</span>
+
+        <h2>De ARPANET a Internet</h2>
+
+        <p>
+        En 1972, ARPANET fue presentada en una conferencia
+        internacional en Washington. Los científicos
+        demostraron que su sistema funcionaba al conectar
+        40 puntos en diferentes lugares.
+        </p>
+
+        <p>
+        A partir de ese momento comenzaron a aparecer
+        otras redes que también querían conectar computadoras.
+        Entre ellas estaban:
+        </p>
+
+        <div class="redes">
+
+            <p><b>1974 - Telenet:</b> Una versión comercial de ARPANET.</p>
+
+            <p><b>1979 - Usenet:</b> Un sistema para compartir mensajes.</p>
+
+            <p><b>1981 - Bitnet:</b> Una red que conectaba universidades.</p>
+
+            <p><b>1982 - Eunet:</b> Una red que conectaba Reino Unido, Escandinavia y Holanda.</p>
+
+        </div>
+
+        <p>
+        Sin embargo, todas estas redes necesitaban una forma
+        de comunicarse entre sí. Por eso, en 1982, ARPANET
+        adoptó el protocolo TCP/IP, que permitió establecer
+        las bases de Internet como una red de redes.
+        </p>
+
+    </section>
+
+    <section class="capitulo">
+
+        <span class="numero">CAPÍTULO IV</span>
+
+        <h2>El crecimiento de las conexiones</h2>
+
+        <p>
+        Durante los años ochenta, las computadoras comenzaron
+        a desarrollarse rápidamente. Cada vez más personas
+        e instituciones querían utilizarlas para intercambiar
+        información.
+        </p>
+
+        <p>
+        El correo electrónico también ayudó a que las redes
+        crecieran, porque permitía enviar mensajes de una
+        computadora a otra.
+        </p>
+
+        <p>
+        Poco a poco, Internet fue creciendo y conectando
+        cada vez más computadoras alrededor del mundo.
+        Lo que antes parecía un sueño estaba tomando forma.
+        </p>
+
+    </section>
+
+    <section class="capitulo" id="www">
+
+        <span class="numero">CAPÍTULO V</span>
+
+        <h2>La llegada de la World Wide Web</h2>
+
+        <p>
+        En esta parte de la historia aparece un personaje
+        muy importante: Tim Berners-Lee.
+        </p>
+
+        <p>
+        Junto con otros científicos del CERN, diseñó una
+        manera más sencilla de buscar y consultar documentos
+        utilizando Internet.
+        </p>
+
+        <p>
+        Así nació la World Wide Web (WWW), un sistema de
+        páginas y sitios web que podían consultarse mediante
+        un navegador utilizando el protocolo HTTP.
+        </p>
+
+        <p>
+        En 1991, esta tecnología fue presentada al público.
+        Al principio existían muy pocas páginas web,
+        pero poco a poco comenzaron a aparecer muchas más.
+        </p>
+
+        <p>
+        En 1993, Mark Andreessen y su equipo publicaron
+        Mosaic, un navegador que facilitaba la navegación
+        y mostraba gráficos junto con los textos.
+        </p>
+
+        <p>
+        Gracias a estos avances, Internet comenzó a llegar
+        a más personas. Aparecieron páginas personales,
+        actividades comerciales y nuevas formas de compartir
+        información.
+        </p>
+
+    </section>
+
+    <section class="capitulo final">
+
+        <span class="numero">EPÍLOGO</span>
+
+        <h2>Un mundo conectado</h2>
+
+        <p>
+        Y así termina nuestra historia sobre el nacimiento
+        de Internet. Lo que comenzó como un proyecto para
+        conectar computadoras terminó convirtiéndose en
+        una herramienta que transformó la comunicación,
+        la educación, el entretenimiento y el trabajo.
+        </p>
+
+        <p>
+        Hoy podemos hablar con personas de otros países,
+        investigar, estudiar, compartir fotografías y
+        aprender cosas nuevas gracias a aquella idea
+        que comenzó hace muchos años.
+        </p>
+
+        <p>
+        <b>Pero esta aventura todavía no termina...
+        ¡Internet continúa evolucionando cada día!</b>
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <h3>✦ FIN DEL RECORRIDO HISTÓRICO ✦</h3>
+
+    <p>La historia de Internet - Un viaje por el pasado tecnológico.</p>
+
+    <p>© 2026 - Proyecto escolar</p>
+
+</footer>
+
+</body>
+</html>
